@@ -1,0 +1,21 @@
+# Datasets
+Data_Updated_5/
+*.jpg
+*.jpeg
+*.png
+
+# Models
+*.h5
+*.hdf5
+*.pth
+*.pb
+*.model/
+
+# Archives
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/

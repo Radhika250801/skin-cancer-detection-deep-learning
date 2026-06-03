@@ -1,0 +1,5 @@
+0 Actinic_Keratosis
+1 Basal_Cell_Carcinoma
+2 Dermatofibroma
+3 Melanoma
+4 Pigmented_Benign_Keratosis
